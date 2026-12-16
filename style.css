@@ -1,0 +1,32 @@
+
+body {
+    background-color: #D5E1EF;
+    align-items: center;
+    display: flex;
+  justify-content: center;
+  font-family: 'Outfit';
+}
+figure {
+    background-color: #FFFFFF;
+    width: 320px;
+    height: auto;
+    padding: 24px;
+    border-radius: 20px;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+section {
+    padding: 16px;
+    text-align: center;
+}
+img {
+    align-items: center;
+    display: block;
+    width: 100%;
+}
+p {
+        color: #68778D;
+}
+h2 {
+    color: #1F314F;
+}
